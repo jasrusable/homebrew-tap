@@ -3,9 +3,9 @@
 class OpenwrtConfigurator < Formula
   desc "Describe your network once; configure every OpenWrt router and access point"
   homepage "https://github.com/jasrusable/openwrt-configurator"
-  url "https://github.com/jasrusable/openwrt-configurator/releases/download/v0.1.8/openwrt-configurator-node.tar.gz"
-  version "0.1.8"
-  sha256 "d50196569d3a1ec28f1476b0d4b1b8459d0ac3f8fc95686d664827ff4fbe6f14"
+  url "https://github.com/jasrusable/openwrt-configurator/releases/download/v0.1.9/openwrt-configurator-node.tar.gz"
+  version "0.1.9"
+  sha256 "7bba95831e73bfbe1ee689406aaedb0d61527159f990e5b3fa341756b56183ea"
   license "AGPL-3.0-or-later"
 
   # The Node build, as QuickJS cannot listen on a port for the web UI.
